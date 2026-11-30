@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">SimpleCalc</string>
+    <string name="operand_one_hint">Enter first number</string>
+    <string name="operand_two_hint">Enter second number</string>
+    <string name="add">ADD</string>
+    <string name="sub">SUB</string>
+    <string name="div">DIV</string>
+    <string name="mul">MUL</string>
+    <string name="computation_error">Error</string>
+</resources>
